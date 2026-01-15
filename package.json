@@ -6,6 +6,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
+  "repository": "https://github.com/pavletto/oidc-npm-test-1768477595",
   "author": "",
   "license": "ISC",
   "description": "",
